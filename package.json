@@ -8,6 +8,6 @@
     "babel-loader": "^7.1.2",
     "presto-ui": "^0.3.3",
     "webpack": "^3.5.5",
-    "webpack-dev-server": "2.9.7"
+    "webpack-dev-server": "5.2.1"
   }
 }
